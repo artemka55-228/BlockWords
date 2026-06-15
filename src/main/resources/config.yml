@@ -3,13 +3,13 @@ lang: "en"
 
 messages:
   ru:
-    prefix: "&c[BlockWords] &7"
-    warn-ru: "&cЭй! Это слово запрещено на серевре!"
+    prefix: "§c[BlockWords] §7"
+    warn: "§cЭй! Это слово запрещено на серевре!"
   en:
-    prefix: "&c[BlockWords] &7"
-    warn-en: "&cHey! This word is blocked on the server!"
+    prefix: "§c[BlockWords] §7"
+    warn: "§cHey! This word is blocked on the server!"
 
 #Here you can write words that are prohibited. One line per word. You can add or subtract words.
-blocked-words:
+banned-words:
   - "moron"
   - "idiot"
